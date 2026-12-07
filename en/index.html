@@ -2314,6 +2314,14 @@
     .hero-nl .nl-label { color: var(--cream); opacity: 0.9; }
     .hero-nl .nl-consent { color: var(--cream); opacity: 0.9; }
     .hero-nl .nl-form input[type="email"] { background: rgba(255,255,255,0.08); }
+
+    /* Google-Bewertung (Text, kein Widget) */
+    .g-rating { display: flex; align-items: center; gap: 0.55rem; width: fit-content; margin-top: 0.9rem; min-height: 32px; text-decoration: none; color: var(--cream, #F2EDE6); font-size: 0.82rem; letter-spacing: 0.02em; opacity: 0.95; }
+    .g-rating[hidden] { display: none; }
+    .g-stars { color: #F4C95D; letter-spacing: 0.12em; font-size: 0.95rem; }
+    .g-text { text-decoration: underline; text-decoration-color: rgba(242,237,230,0.4); text-underline-offset: 3px; }
+    .g-rating:hover .g-text, .g-rating:focus-visible .g-text { text-decoration-color: currentColor; }
+    .g-rating--center { margin: 0 auto 1.25rem; }
   </style>
   <meta name="theme-color" content="#130A04">
   <link rel="stylesheet" href="../design.css">
@@ -2401,6 +2409,7 @@
           <p class="nl-error" id="nl-hero-err" style="display:none;font-size:0.8rem;color:rgba(242,237,230,0.7);margin-top:0.5rem;">Something went wrong. Email us directly at <a href="mailto:booking@rickysachs.com" style="color:var(--cream);">booking@rickysachs.com</a></p>
         </div>
       </div>
+      <a class="g-rating" data-google-rating hidden></a>
     </div>
   </div>
 
@@ -3302,5 +3311,6 @@
   </script>
 
   <script defer src="../design.js"></script>
+  <script src="/google-rating.js" defer></script>
 </body>
 </html>

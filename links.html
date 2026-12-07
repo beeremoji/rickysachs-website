@@ -264,6 +264,14 @@
     @media (max-width: 600px) {
       .ai-label { width: 78px; right: 0.6rem; bottom: calc(0.6rem + var(--cookie-h, 0px)); }
     }
+  
+    /* Google-Bewertung (Text, kein Widget) */
+    .g-rating { display: flex; align-items: center; gap: 0.55rem; width: fit-content; margin-top: 0.9rem; min-height: 32px; text-decoration: none; color: var(--cream, #F2EDE6); font-size: 0.82rem; letter-spacing: 0.02em; opacity: 0.95; }
+    .g-rating[hidden] { display: none; }
+    .g-stars { color: #F4C95D; letter-spacing: 0.12em; font-size: 0.95rem; }
+    .g-text { text-decoration: underline; text-decoration-color: rgba(242,237,230,0.4); text-underline-offset: 3px; }
+    .g-rating:hover .g-text, .g-rating:focus-visible .g-text { text-decoration-color: currentColor; }
+    .g-rating--center { margin: 0 auto 1.25rem; }
   </style>
   <link rel="stylesheet" href="design.css">
 </head>
@@ -276,6 +284,8 @@
   </nav>
 
   <main>
+
+    <a class="g-rating g-rating--center" data-google-rating hidden></a>
 
     <div class="btn-group">
 
@@ -380,5 +390,6 @@
   <script defer src="design.js"></script>
 
   <img class="ai-label" src="img/ai-generated-label.webp" alt="KI-generiertes Bild" width="96" height="30">
+  <script src="/google-rating.js" defer></script>
 </body>
 </html>
