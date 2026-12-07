@@ -2042,7 +2042,12 @@
     .g-stars { color: #F4C95D; letter-spacing: 0.12em; font-size: 0.95rem; }
     .g-text { text-decoration: underline; text-decoration-color: rgba(242,237,230,0.4); text-underline-offset: 3px; }
     .g-rating:hover .g-text, .g-rating:focus-visible .g-text { text-decoration-color: currentColor; }
-    .g-rating--center { margin: 0 auto 1.25rem; }
+    .g-text-short { display: none; }
+    .g-rating--nav { margin: 0 auto 0 1.1rem; min-width: 0; font-size: 0.8rem; text-shadow: 0 1px 6px rgba(0,0,0,0.7); }
+    .g-rating--nav .g-text-short { display: inline; }
+    .g-rating--nav .g-text { display: none; }
+    @media (min-width: 1280px) { .g-rating--nav .g-text { display: inline; } .g-rating--nav .g-text-short { display: none; } }
+    @media (max-width: 420px) { .g-rating--nav { margin-left: 0.7rem; } .g-rating--nav .g-stars { font-size: 0.8rem; letter-spacing: 0.06em; } }
   </style>
   <meta name="theme-color" content="#130A04">
   <link rel="stylesheet" href="design.css">
@@ -2057,6 +2062,7 @@
     <a href="#top" class="nav-logo">
       <img src="img/logo_long.webp" alt="Ricky Sachs" width="128" height="64" fetchpriority="high">
     </a>
+    <a class="g-rating g-rating--nav" data-google-rating hidden></a>
     <ul class="nav-links" id="nav-links">
       <li><a href="#musik">Musik</a></li>
       <li><a href="#shows">Shows</a></li>
@@ -2130,7 +2136,6 @@
           <p class="nl-error" id="nl-hero-err" style="display:none;font-size:0.8rem;color:rgba(242,237,230,0.7);margin-top:0.5rem;">Fehler beim Eintragen. Schreib direkt an <a href="mailto:booking@rickysachs.com" style="color:var(--cream);">booking@rickysachs.com</a></p>
         </div>
       </div>
-      <a class="g-rating" data-google-rating hidden></a>
     </div>
   </div>
 

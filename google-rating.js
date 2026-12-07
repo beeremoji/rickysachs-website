@@ -22,7 +22,7 @@
     a.target = "_blank";
     a.rel = "noopener";
     a.setAttribute("aria-label", t.aria.replace("%v", value).replace("%c", R.count).replace("%l", label));
-    a.innerHTML = '<span class="g-stars" aria-hidden="true">★★★★★</span><span class="g-text" aria-hidden="true">' + value + " · " + R.count + " " + label + "</span>";
+    a.innerHTML = '<span class="g-stars" aria-hidden="true">★★★★★</span><span class="g-text" aria-hidden="true">' + value + " · " + R.count + " " + label + '</span><span class="g-text-short" aria-hidden="true">' + value + " (" + R.count + ")</span>";
     a.hidden = false;
   }
 })();

@@ -271,7 +271,12 @@
     .g-stars { color: #F4C95D; letter-spacing: 0.12em; font-size: 0.95rem; }
     .g-text { text-decoration: underline; text-decoration-color: rgba(242,237,230,0.4); text-underline-offset: 3px; }
     .g-rating:hover .g-text, .g-rating:focus-visible .g-text { text-decoration-color: currentColor; }
-    .g-rating--center { margin: 0 auto 1.25rem; }
+    .g-text-short { display: none; }
+    .g-rating--nav { margin: 0 auto 0 1.1rem; min-width: 0; font-size: 0.8rem; text-shadow: 0 1px 6px rgba(0,0,0,0.7); }
+    .g-rating--nav .g-text-short { display: inline; }
+    .g-rating--nav .g-text { display: none; }
+    @media (min-width: 1280px) { .g-rating--nav .g-text { display: inline; } .g-rating--nav .g-text-short { display: none; } }
+    @media (max-width: 420px) { .g-rating--nav { margin-left: 0.7rem; } .g-rating--nav .g-stars { font-size: 0.8rem; letter-spacing: 0.06em; } }
   </style>
   <link rel="stylesheet" href="design.css">
 </head>
@@ -281,11 +286,10 @@
     <a href="/" class="nav-logo">
       <img src="img/logo_long.webp" alt="Ricky Sachs" width="176" height="64">
     </a>
+    <a class="g-rating g-rating--nav" data-google-rating hidden></a>
   </nav>
 
   <main>
-
-    <a class="g-rating g-rating--center" data-google-rating hidden></a>
 
     <div class="btn-group">
 
