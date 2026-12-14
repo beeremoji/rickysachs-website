@@ -19,181 +19,14 @@
   <link rel="alternate" hreflang="fr" href="https://rickysachs.com/fr/privacy.html">
   <link rel="alternate" hreflang="es" href="https://rickysachs.com/es/privacy.html">
   <link rel="alternate" hreflang="x-default" href="https://rickysachs.com/datenschutz.html">
-  <style>
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/lato-300.woff2') format('woff2'); }
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/lato-400.woff2') format('woff2'); }
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/lato-700.woff2') format('woff2'); }
-    @font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair-700.woff2') format('woff2'); }
-    @font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/playfair-400i.woff2') format('woff2'); }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --brown-dark: #3A2416;
-      --brown-mid: #5C4433;
-      --brown-light: #7A5C46;
-      --cream: #F2EDE6;
-      --cream-dark: #E0D8CE;
-      --text-dark: #2C1A0E;
-    }
-
-    body {
-      font-family: 'Lato', sans-serif;
-      background: var(--cream);
-      color: var(--text-dark);
-      font-weight: 300;
-    }
-
-    nav {
-      background: var(--brown-dark);
-      padding: 0 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 56px;
-    }
-
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-    }
-
-    .nav-logo img {
-      height: 36px;
-      width: auto;
-      mix-blend-mode: screen;
-    }
-
-    .nav-back {
-      color: var(--cream-dark);
-      text-decoration: none;
-      font-size: 0.8rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      opacity: 0.6;
-      transition: opacity 0.2s;
-    }
-
-    .nav-back:hover { opacity: 1; }
-
-    .content {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 5rem 2.5rem 6rem;
-    }
-
-    .section-label {
-      font-size: 0.7rem;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      color: var(--brown-light);
-      margin-bottom: 0.75rem;
-      display: block;
-    }
-
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      font-weight: 700;
-      margin-bottom: 3rem;
-      line-height: 1.1;
-    }
-
-    h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin-top: 3rem;
-      margin-bottom: 1rem;
-      color: var(--brown-mid);
-    }
-
-    h3 {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-top: 1.75rem;
-      margin-bottom: 0.5rem;
-      color: var(--text-dark);
-    }
-
-    p {
-      line-height: 1.85;
-      margin-bottom: 1rem;
-      color: #4A3828;
-      font-size: 0.95rem;
-    }
-
-    address {
-      font-style: normal;
-      line-height: 1.85;
-      margin-bottom: 1rem;
-      color: #4A3828;
-      font-size: 0.95rem;
-    }
-
-    a {
-      color: var(--brown-mid);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    a:hover { color: var(--brown-dark); }
-
-    .divider {
-      border: none;
-      border-top: 1px solid var(--cream-dark);
-      margin: 3.5rem 0;
-    }
-
-    ul {
-      margin: 0.5rem 0 1rem 1.25rem;
-      color: #4A3828;
-      font-size: 0.95rem;
-      line-height: 1.85;
-    }
-
-    .highlight-box {
-      background: var(--cream-dark);
-      padding: 1.25rem 1.5rem;
-      margin: 1.5rem 0;
-      border-left: 3px solid var(--brown-light);
-      font-size: 0.9rem;
-      line-height: 1.75;
-      color: #4A3828;
-    }
-
-    footer {
-      background: var(--brown-dark);
-      padding: 2rem 2.5rem;
-      text-align: center;
-    }
-
-    footer p {
-      font-size: 0.72rem;
-      color: var(--cream-dark);
-      opacity: 0.35;
-    }
-
-    footer a { color: inherit; opacity: 0.6; }
-
-    .lang-row {
-      margin-top: -2rem;
-      margin-bottom: 2.5rem;
-      font-size: 0.8rem;
-      letter-spacing: 0.04em;
-    }
-
-    @media (max-width: 600px) {
-      .content { padding: 3rem 1.5rem 4rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="/legal.css">
   <link rel="stylesheet" href="design.css">
 </head>
 <body>
 
   <nav>
     <a href="/" class="nav-logo">
-      <img src="img/logo.png" alt="Ricky Sachs">
+      <img src="/img/logo-small.webp" width="36" height="36" alt="Ricky Sachs">
     </a>
     <a href="/" class="nav-back">&#8592; Zurück</a>
   </nav>
@@ -268,8 +101,8 @@
     </ul>
     <p>Diese Daten sind nicht bestimmten Personen zuordenbar und werden nicht mit anderen Datenquellen zusammengeführt. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der technischen Bereitstellung der Website). GitHub hat sich dem EU-US Data Privacy Framework angeschlossen. Datenschutzinformationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>.</p>
 
-    <h3>4. Booking-Formular (Vercel + HubSpot)</h3>
-    <p>Das Booking-Anfrageformular dieser Website übermittelt die eingegebenen Daten per verschlüsselter HTTPS-Verbindung an eine serverlose Funktion, die auf der Infrastruktur von <strong>Vercel</strong> (Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA) betrieben wird. Die Funktion legt die Daten anschließend automatisiert im CRM-System <strong>HubSpot</strong> an.</p>
+    <h3>4. Formulare und Booking (Cloudflare Workers + HubSpot)</h3>
+    <p>Das Booking-Anfrageformular dieser Website übermittelt die eingegebenen Daten per verschlüsselter HTTPS-Verbindung an eine serverlose Funktion, die auf der Infrastruktur von <strong>Cloudflare Workers</strong> (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA) betrieben wird. Die Funktion legt die Daten anschließend automatisiert im CRM-System <strong>HubSpot</strong> an. Über dieselbe Funktion werden auch Newsletter-Anmeldungen an MailerLite (Punkt 7) weitergeleitet.</p>
     <p>Folgende Daten werden verarbeitet:</p>
     <ul>
       <li>Name (Pflichtfeld)</li>
@@ -278,7 +111,7 @@
       <li>Art der Veranstaltung, Datum, Ort/Venue, Gästeanzahl, PA/Beschallung, Indoor/Outdoor</li>
       <li>Freitext-Nachricht (freiwillig)</li>
     </ul>
-    <p><strong>Verarbeitung durch Vercel:</strong> Die Daten werden ausschließlich zur Weiterleitung an HubSpot kurzzeitig verarbeitet und nicht dauerhaft auf Vercel-Infrastruktur gespeichert. Vercel stellt eine DSGVO-konforme Auftragsverarbeitung bereit; die Datenübertragung in die USA erfolgt auf Grundlage der Standardvertragsklauseln der EU-Kommission (Art. 46 Abs. 2 lit. c DSGVO). Datenschutzinformationen: <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">vercel.com/legal/privacy-policy</a>.</p>
+    <p><strong>Verarbeitung durch Cloudflare:</strong> Die Daten werden ausschließlich zur Weiterleitung an HubSpot, Resend und MailerLite kurzzeitig verarbeitet und nicht dauerhaft bei Cloudflare gespeichert; es werden keine Request-Protokolle gespeichert. Zur Abwehr von Missbrauch wird Ihre IP-Adresse für höchstens eine Stunde im Arbeitsspeicher gehalten (Begrenzung der Anfragen pro Stunde). Zusätzlich werden anonyme Tageszähler (nur die Anzahl der Anfragen, ohne personenbezogene Daten) für 14 Tage gespeichert. Mit Cloudflare besteht ein Auftragsverarbeitungsvertrag (Art. 28 DSGVO). Cloudflare hat sich dem EU-US Data Privacy Framework angeschlossen (Art. 45 DSGVO); ergänzend gelten die Standardvertragsklauseln der EU-Kommission. Datenschutzinformationen: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">cloudflare.com/privacypolicy</a>.</p>
     <p><strong>Verarbeitung durch HubSpot:</strong> Die Booking-Daten werden als Kontakt und Anfrage in HubSpot CRM gespeichert und zur Bearbeitung und Nachverfolgung der Anfrage genutzt. Anbieter: HubSpot Ireland Limited, 2nd Floor 30 North Wall Quay, Dublin 1, Irland. Das genutzte HubSpot-Konto wird auf EU-Servern betrieben. Datenschutzinformationen: <a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener noreferrer">legal.hubspot.com/privacy-policy</a>.</p>
     <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Durchführung vorvertraglicher Maßnahmen auf Anfrage der betroffenen Person). Die Daten werden ausschließlich zur Bearbeitung der Booking-Anfrage verwendet. Alternativ ist eine direkte Kontaktaufnahme per E-Mail möglich: <a href="mailto:booking@rickysachs.com">booking@rickysachs.com</a></p>
 

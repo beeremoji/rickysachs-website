@@ -280,13 +280,6 @@
   }
   </script>
   <style>
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/lato-300.woff2') format('woff2'); }
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/lato-400.woff2') format('woff2'); }
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/lato-700.woff2') format('woff2'); }
-    @font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair-700.woff2') format('woff2'); }
-    @font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/playfair-400i.woff2') format('woff2'); }
-  </style>
-  <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -2039,7 +2032,7 @@
     /* Google-Bewertung (Text, kein Widget) */
     .g-rating { display: flex; align-items: center; gap: 0.55rem; width: fit-content; margin-top: 0.9rem; min-height: 32px; text-decoration: none; color: var(--cream, #F2EDE6); font-size: 0.82rem; letter-spacing: 0.02em; opacity: 0.95; }
     .g-rating[hidden] { display: none; }
-    .g-stars { color: #F4C95D; letter-spacing: 0.12em; font-size: 0.95rem; }
+    .g-stars { color: #F4C95D; letter-spacing: 0.08em; font-size: 1.425rem; line-height: 1; }
     .g-text { text-decoration: underline; text-decoration-color: rgba(242,237,230,0.4); text-underline-offset: 3px; }
     .g-rating:hover .g-text, .g-rating:focus-visible .g-text { text-decoration-color: currentColor; }
     .g-text-short { display: none; }
@@ -2047,7 +2040,7 @@
     .g-rating--nav .g-text-short { display: inline; }
     .g-rating--nav .g-text { display: none; }
     @media (min-width: 1280px) { .g-rating--nav .g-text { display: inline; } .g-rating--nav .g-text-short { display: none; } }
-    @media (max-width: 420px) { .g-rating--nav { margin-left: 0.7rem; } .g-rating--nav .g-stars { font-size: 0.8rem; letter-spacing: 0.06em; } }
+    @media (max-width: 420px) { .g-rating--nav { margin-left: 0.7rem; } .g-rating--nav .g-stars { font-size: 1.2rem; letter-spacing: 0.02em; } }
   </style>
   <meta name="theme-color" content="#130A04">
   <link rel="stylesheet" href="design.css">
@@ -2624,7 +2617,7 @@
         btn.textContent = 'Wird gesendet ...';
         btn.disabled = true;
 
-        fetch('https://rickysachs-website.vercel.app/api/webhook', {
+        fetch('https://rickysachs-api.rickysachs.workers.dev/api/webhook', {
           method: 'POST',
           headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -2781,7 +2774,7 @@
         if (!tsField || !tsField.value) { if (errEl) errEl.style.display = 'block'; return; }
         if (errEl) errEl.style.display = 'none';
         if (btn) { btn.disabled = true; }
-        fetch('https://rickysachs-website.vercel.app/api/newsletter', {
+        fetch('https://rickysachs-api.rickysachs.workers.dev/api/newsletter', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email: email, 'cf-turnstile-response': tsField.value }),

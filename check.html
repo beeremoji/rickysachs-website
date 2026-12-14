@@ -17,13 +17,6 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
   <style>
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/lato-300.woff2') format('woff2'); }
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/lato-400.woff2') format('woff2'); }
-    @font-face { font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/lato-700.woff2') format('woff2'); }
-    @font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair-700.woff2') format('woff2'); }
-    @font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/playfair-400i.woff2') format('woff2'); }
-  </style>
-  <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --brown-dark: #3A2416; --brown-mid: #5C4433; --brown-light: #7A5C46;
@@ -634,7 +627,7 @@
       var fullMessage = 'Booker-Check-Ergebnis: ' + rickyCount + '/' + answers.length + ' für Ricky Sachs.\n' +
         answerSummary + (msg ? ('\n\nNachricht: ' + msg) : '');
 
-      fetch('https://rickysachs-website.vercel.app/api/webhook', {
+      fetch('https://rickysachs-api.rickysachs.workers.dev/api/webhook', {
         method: 'POST',
         headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
         body: JSON.stringify({

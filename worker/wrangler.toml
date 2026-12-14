@@ -1,0 +1,16 @@
+name = "rickysachs-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[triggers]
+crons = ["0 7 * * *"] # 07:00 UTC = 08:00 Uhr MEZ / 09:00 Uhr MESZ
+
+# Keine dauerhaften Request-Logs bei Cloudflare (Datenschutz). Live-Fehlersuche: npx wrangler tail
+[observability]
+enabled = false
+
+# Tageszähler für den Bericht (nur Anzahlen, keine personenbezogenen Daten)
+[[kv_namespaces]]
+binding = "STATS"
+id = "80d1f8f49fa4479ea339e79ca90c718d"

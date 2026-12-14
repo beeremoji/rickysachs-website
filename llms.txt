@@ -16,6 +16,7 @@
 ## Booking
 
 - [Ricky Sachs buchen](https://rickysachs.com/booking): Anfrage mit Datum, Ort und Anlass; man erhält ein unverbindliches Angebot
+- [Electronic Press Kit](https://rickysachs.com/epk): Live-Video, Bio, Hörproben, Pressefotos, Logos; dort auch eine Kurzanfrage in drei Schritten
 - Booking-Kontakt: booking@rickysachs.com, Telefon +49 176 87652996
 - Einsatzgebiet: regelmäßig in Baden-Württemberg (Aalen, Ostalb, Ulm, Stuttgart, Schwäbisch Gmünd, Heidenheim) und deutschlandweit
 - Anlässe: Konzerte, Festivals, Stadtfeste, Firmenfeiern, Hochzeiten und private Feiern, US-Car- und Biker-Treffen, Western- und Country-Events, Pubs, Biergärten, Vereinsfeste, Country Festivals
@@ -48,7 +49,9 @@
 - [Homepage (English)](https://rickysachs.com/en/)
 - [Page d'accueil (Français)](https://rickysachs.com/fr/)
 - [Página de inicio (Español)](https://rickysachs.com/es/)
+- [Electronic Press Kit](https://rickysachs.com/epk): Material für Presse und Booker
 - [Links](https://rickysachs.com/links): alle Profile und Newsletter auf einen Blick
+- Pressematerial zum Download: [Tech Rider (PDF)](https://rickysachs.com/files/RickySachs_TechRider27.pdf); Bio, Pressefotos und Logos auf der EPK-Seite
 
 ## Optional
 
